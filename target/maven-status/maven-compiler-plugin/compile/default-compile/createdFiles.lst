@@ -1,0 +1,11 @@
+view\MainFrame$2.class
+com\bricio\crudprodutos\MainApp.class
+view\ListarFrame.class
+view\ListarFrame$1.class
+view\MainFrame$4.class
+dao\ProdutoDAO.class
+model\Produto.class
+util\ConnectionFactory.class
+view\MainFrame$1.class
+view\MainFrame.class
+view\MainFrame$3.class
